@@ -1,0 +1,57 @@
+[
+  {
+    "villeDepart": "Paris",
+    "villeArrivee": "New York",
+    "dateDepart": "2025-10-15T09:30:00",
+    "dateArrivee": "2025-10-15T12:00:00",
+    "tempsTrajet": 450,
+    "prix": 580,
+    "capacite": 220
+    
+  },
+  {
+    "villeDepart": "Londres",
+    "villeArrivee": "Tokyo",
+    "dateDepart": "2025-11-20T21:00:00",
+    "dateArrivee": "2025-11-21T17:30:00",
+    "tempsTrajet": 750,
+    "prix": 950,
+    "capacite": 300
+  },
+  {
+    "villeDepart": "Djerba",
+    "villeArrivee": "Paris",
+    "dateDepart": "2025-09-28T08:00:00",
+    "dateArrivee": "2025-09-28T11:30:00",
+    "tempsTrajet": 210,
+    "prix": 180,
+    "capacite": 180
+  },
+  {
+    "villeDepart": "Paris",
+    "villeArrivee": "Rome",
+    "dateDepart": "2025-10-05T07:15:00",
+    "dateArrivee": "2025-10-05T09:20:00",
+    "tempsTrajet": 125,
+    "prix": 95,
+    "capacite": 150
+  },
+  {
+    "villeDepart": "Lyon",
+    "villeArrivee": "Barcelone",
+    "dateDepart": "2025-10-12T18:00:00",
+    "dateArrivee": "2025-10-12T19:30:00",
+    "tempsTrajet": 90,
+    "prix": 75,
+    "capacite": 120
+  },
+  {
+    "villeDepart": "Nice",
+    "villeArrivee": "Dubaï",
+    "dateDepart": "2025-11-01T23:00:00",
+    "dateArrivee": "2025-11-02T08:45:00",
+    "tempsTrajet": 405,
+    "prix": 450,
+    "capacite": 250
+  }
+]
